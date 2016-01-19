@@ -6,6 +6,15 @@
 
 ***
 
+###Supported Firmware
+1. Marlin
+2. Smoothieware
+3. Grbl
+4. LasaurGrb
+
+***
+
+
 ###Supported File Types
     
 1. DXF
@@ -16,9 +25,9 @@
 
 
 ###Built in applications
-1. Raster
-2. Jscad customizer
-3. Machine Calibration
+1. Raster to Gcode
+2. Jscad customizer - Gear generator, Tabbed box
+3. Laser Calibration
 
 ***
 ###Transformations
@@ -32,14 +41,15 @@
 ***
 ###Machine Control
 
-1. Control multiple machines
-2. Pronterface style machine control widget
+1. Control multiple lasers
+2. Pronterface style laser control widget
 3. Com port selection
-4. Send command to machine
+4. 3D printer support (Beta)
 
 ***
 ###Console
 1. View commands
+2. Send command to laser
 
 ***
 
@@ -47,7 +57,7 @@
 1. Enter material thickness
 2. Paste Gcode
 3. Save Gcode to file
-4. Send to machine
+4. Send to laser
 
 ***
 
