@@ -1,3 +1,11 @@
+###General
+
+1. Platform independent
+2. Open source
+3. Continued active development
+
+
+
 ###Supported File Types
     
 1. DXF
