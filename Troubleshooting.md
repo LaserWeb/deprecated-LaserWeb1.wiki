@@ -13,4 +13,6 @@ The LaserWeb code changes daily. Make sure you have updated the files before run
 ####Known Bugs/Issues
 Use the following link to access the Issues tab in the Github repository:
 https://github.com/openhardwarecoza/LaserWeb/issues
+
+Before opening a new issue, please check the issues list to make sure you are not duplicating an existing issue or feature enhancement request.
 ***
