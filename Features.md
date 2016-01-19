@@ -31,16 +31,18 @@
 
 ***
 ###Console
-
 1. View commands
-***
-###Job Window
 
+***
+
+###Job Window
 1. Enter material thickness
 2. Paste Gcode
 3. Save Gcode to file
 4. Send to machine
+
 ***
+
 ###Other
 
 1. Check for updates
