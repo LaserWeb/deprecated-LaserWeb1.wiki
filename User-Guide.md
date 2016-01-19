@@ -55,23 +55,63 @@ Ariel, place your documentation between here and the triple asteriks below.
 
 ####Calibrate
 
-####JSCAD
+***
+
+####Jscad
+
+***
 
 #####Gear Generator
 
+***
+
 #####Tabbed Box
+
+***
 
 ##Job Window
 ###Status
+
+***
+
 ###Code Window
+
+***
+
 ###Save Gcode
 
+***
+
 ##Transformations
+###Resize
+
+***
+
+###Move
+
+***
+
+###Rotate
+
+***
+
+###Fix Co-ordinates
+
+***
+
+###Mirror
+
+
+***
 
 ##Machine Window
 
+***
+
 ###Machine Control Widget
+
+***
 
 ##Console Window
 
-##
+***
