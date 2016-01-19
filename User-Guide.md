@@ -25,13 +25,31 @@ You should now see the software in the Chrome browser window.
 
 ###Import Files
 ####Gcode
+There are two ways to load a Gcode file.
+
+1. Click the Gcode button and choose the Gcode file to load.
+2. Cut and paste the Gcode into the Jobs window.
+
 ####DXF
+
+1. Click the DXF button and choose the DXF file to load.
+
 ####SVG
+
+1. Click the SVG button and choose the file to load.
+
+***
+
 ###Apps
+
 ####Raster
+
 ####Calibrate
+
 ####JSCAD
+
 #####Gear Generator
+
 #####Tabbed Box
 
 ##Job Window
