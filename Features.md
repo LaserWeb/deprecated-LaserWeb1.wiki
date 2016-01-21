@@ -17,9 +17,10 @@
 
 ###Supported File Types
     
-1. DXF
-2. SVG
-3. Gcode
+1. DXF:  Polyline DXF only, no arc/spline support
+2. SVG:  Almost no limitations
+3. Gcode:  As defined by http://reprap.org/wiki/G-code
+4. PNG/JPG/BMP:  Raster engraving from images. Note all processing is in the browser so stick to resolutions lower than say 500px
 
 ***
 
@@ -32,6 +33,8 @@
 ***
 ###Transformations
 
+Note; transformations should be used on light weight gcode files.  You CAD workflow will have much more power and speed! 
+
 1. Resize
 2. Rotate
 3. Move location in work area
@@ -41,10 +44,9 @@
 ***
 ###Machine Control
 
-1. Control multiple lasers
-2. Pronterface style laser control widget
-3. Com port selection
-4. 3D printer support (Beta)
+1. Control multiple lasers at once.  All connected machines can be managed from a single instance of LaserWeb
+2. Pronterface style laser control widget, which dynamically adapts available features according to the firmware availability 
+3. 3D printer support (Beta)
 
 ***
 ###Console
@@ -54,10 +56,11 @@
 ***
 
 ###Job Window
-1. Enter material thickness
+1. Enter material thickness (Used with the DXF Import module to allow for multipass cuts)
 2. Paste Gcode
 3. Save Gcode to file
 4. Send to laser
+5. View Gcode
 
 ***
 
