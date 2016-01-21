@@ -10,7 +10,7 @@ Through the wonder that is the global open source community, however, that hasn'
 
 If you sell laser machines / parts / electronics / anything remotely related - I am happy to say we'll gladly take your bribe in exchange for sticking your logo on this page and linking to your stores! We'll probably even hook up the hardware you donate and figure out how it works and add that info/specifics/settings to this here Wiki! If you have any business common sense, you'd see thats a pretty good ROI out of your marketing budget (;
 
-Don't always send it to me (@openhardwarecoza) - please also send donations / hardware to our [Contributors](https://github.com/openhardwarecoza/LaserWeb/graphs/contributors) !
+Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarecoza)) - please also send donations / hardware to our [Contributors](https://github.com/openhardwarecoza/LaserWeb/graphs/contributors) !
 
 # Sponsors:
 
@@ -21,9 +21,9 @@ Shop:  [http://endurancerobots.com/order/order-now-2/](http://endurancerobots.co
 
 #  Paypal Links
 
-* @openhardwarecoza:  If you would like to help with paying the prototyping costs, you can shoot me a donation on Paypal if you wish:
--https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU
--
 -[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU)
--
+
+
+
+*[@openhardwarecoza](https://github.com/openhardwarecoza):  If you would like to help with paying the prototyping costs, you can shoot me a donation on Paypal if you wish: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU
 
