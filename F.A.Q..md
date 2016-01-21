@@ -16,3 +16,12 @@ LaserWeb is an open source software project. It is subject to the GNU AFFERO GEN
 ###Who developed this software
 
 This project was started by Peter van der Walt, with help of 10+ contributors and over 50 beta testers.
+
+### DXF Doesnt Work!
+
+Make sure you are using polyline DXFs without any Arcs!  
+
+The following examples work well:
+* Draw in sketchup and export using the [Guitarlist Plugin](http://www.guitar-list.com/download-software/convert-sketchup-skp-files-dxf-or-stl)
+* Export as Polyline from Fusion 360 using [F360 DXF Spline to Polyline Plugin](https://apps.autodesk.com/FUSION/en/Detail/HelpDoc?id=appstore.exchange.autodesk.com%3Adxfsplinetopolyline_windows64%3Aen)
+* Export as DXF from OpenSCAD and OpenJSCAD
