@@ -19,3 +19,11 @@ Shop:  [http://endurancerobots.com/order/order-now-2/](http://endurancerobots.co
 -- George, kindly sent me a 2.1w L-Cheapo diode laser module.  Waiting on the mailman, will post pics once it arrives!
 ![http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png](http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png)
 
+#  Paypal Links
+
+* @openhardwarecoza:  If you would like to help with paying the prototyping costs, you can shoot me a donation on Paypal if you wish:
+-https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU
+-
+-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU)
+-
+
