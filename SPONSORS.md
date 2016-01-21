@@ -21,8 +21,7 @@ Shop:  [http://endurancerobots.com/order/order-now-2/](http://endurancerobots.co
 
 #  Paypal Links
 
--[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU)
-
+-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://github.com/openhardwarecoza/LaserWeb/wiki/SPONSORS#paypal-links)
 
 
 *[@openhardwarecoza](https://github.com/openhardwarecoza):  If you would like to help with paying the prototyping costs, you can shoot me a donation on Paypal if you wish: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU
