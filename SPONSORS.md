@@ -15,9 +15,20 @@ Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarec
 ## Sponsors:
 
 * Robots Everywhere / Endurance Robots
+
 Shop:  [http://endurancerobots.com/order/order-now-2/](http://endurancerobots.com/order/order-now-2/)
+
 -- George, kindly sent me a 2.1w L-Cheapo diode laser module.  Waiting on the mailman, will post pics once it arrives!
+
 ![http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png](http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png)
+
+* OpenBuildsPartStore.com
+
+Shop: [http://openbuildspartstore.com/](http://openbuildspartstore.com/)
+
+-- Mark, is always supporting the work I do!
+
+![http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png](http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png)
 
 ###  Paypal Links
 
