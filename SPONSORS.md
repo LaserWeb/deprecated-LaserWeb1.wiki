@@ -38,4 +38,4 @@ If you have contributed anything to this project, even a single wiki entry or fi
 
 *[@openhardwarecoza](https://github.com/openhardwarecoza):  If you would like to help with paying the prototyping costs, you can shoot me a donation on Paypal if you wish: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU
 
-
+*[@funinthefalls](https://github.com/funinthefalls): If you like my work on the LaserWeb Wiki or bug hunting I have done, I would gladly accept any donation to help prototype my Laser Safety System: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HMLY2MKN9XV98 (Thank you Peter for letting me post this donation link!)
