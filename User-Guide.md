@@ -110,6 +110,9 @@ Ariel, place your documentation between here and the triple asteriks below.
 
 ###Machine Control Widget
 
+Clicking on the Machine Control button opens the machine control widget that allows you to manually move the laser head.
+![Machine control widget](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/jog%20widget.png)
+
 ***
 
 ##Console Window
