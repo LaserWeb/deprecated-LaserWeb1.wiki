@@ -17,10 +17,14 @@ To start the software:
 1.	Start a windows command prompt by typing "cmd" in windows search (do not type the quotes) 
 2.	In the command prompt window type "cd\laserweb" at the command prompt (do not type the quotes)
 3.	In the command prompt window type "node server" at the command prompt (do not type the quotes)
+![Terminal Window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/terminal.png)
 4.	Start the google Chrome web browser (software is only tested to work with Chrome)
-5.	At the top of the Chrome window type "localhost:8000" in the web address bar (do not type the quotes)
+5.	At the top of the Chrome window type "localhost:8000"  or the IP address from the terminal window
+        in the web address bar (do not type the quotes)
 
 You should now see the software in the Chrome browser window.
+
+![LaserWeb Chrome Window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/laserweb.PNG)
 ##Loading Files
 
 ###Import Files
@@ -30,21 +34,37 @@ There are two ways to load a Gcode file.
 1. Click the Gcode button and choose the Gcode file to load.
 2. Cut and paste the Gcode into the Jobs window.
 
+![Gcode window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/job%20modal.png)
+
 ####DXF
 
-1. Click the DXF button and choose the DXF file to load.
+1. Click the DXF button and choose the DXF file to load. (please note that only polylines are OK, 
+   arcs are not supported.
+2. After selecting the file the following window will appear:
+
+![DXF window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/dxf.png)
 
 ####SVG
 
 1. Click the SVG button and choose the file to load.
+2. After selecting file, the following window will appear:
+
+![SVG Window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/svg.png)
 
 ***
 
 ###Apps
 
 ####Raster
-Ariel, place your documentation between here and the triple asteriks below.
 
+1. Click on the raster button and select the file you want.
+2. After selecting file, the following window will appear:
+
+![Raster Window 1](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/raster.png)
+
+After generating the Gcode, you should see it rendered in the center of the screen:
+
+![Raster Render Window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/raster%20gcode%20viewer.png)
 
 
 
@@ -55,9 +75,15 @@ Ariel, place your documentation between here and the triple asteriks below.
 
 ####Calibrate
 
+1. Clicking on the Calibrate button will bring up the following screen which will help you fine tune your settings:
+
+![Calibration WIndow](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/raster%20calibration.png)
+
 ***
 
 ####Jscad
+
+The Jscad drop down currently has two apps available, a parametric gear generator, and a tabbed box generator.
 
 ***
 
