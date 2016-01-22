@@ -31,7 +31,7 @@ Shop: [http://openbuildspartstore.com/](http://openbuildspartstore.com/)
 ![http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png](http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png)
 
 ###  Paypal Links
-If you hav e contributed anything to this project, even a single wiki entry or fixed one line of code, please add your Paypal link below:  We believe in paying it forward!
+If you have contributed anything to this project, even a single wiki entry or fixed one line of code, please add your Paypal link below:  We believe in paying it forward!
 
 -[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://github.com/openhardwarecoza/LaserWeb/wiki/SPONSORS#paypal-links)
 
