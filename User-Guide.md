@@ -89,9 +89,19 @@ The Jscad drop down currently has two apps available, a parametric gear generato
 
 #####Gear Generator
 
+
+ 
 ***
 
 #####Tabbed Box
+
+If the Tabbed Box generator is chosen the following window will appear:
+
+![Parametric Box generator](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/parametricgenerator.png)
+
+1. Enter in the desired values and click the Update and Preview button.
+2. If you are happy with the results click the Prepare for Laser Cutting button, else edit the values and preview again.
+3. Once satisfied, click Send to Laser.
 
 ***
 
