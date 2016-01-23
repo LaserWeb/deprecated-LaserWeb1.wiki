@@ -1,6 +1,6 @@
 ## This page is a shout out to anyone who's sponsored the project financially or materially.
 
-**_Want to get involved?_** Simple - we have a couple of [Contributors](https://github.com/openhardwarecoza/LaserWeb/graphs/contributors) on the project, who have devoted time and effort to making LaserWeb better than it was before they joined. Many of these contributors do it for nothing but the passion of working on an open source project, and some don't even own a laser. 
+**_Want to get involved?_** Simple - we have a couple of [Contributors](https://github.com/openhardwarecoza/LaserWeb/graphs/contributors) on the project, who have devoted time and effort into making LaserWeb better than it was before they joined. Many of these contributors do it for nothing more than the passion of working on an open source project, and some don't even own a laser. 
 
 Through the wonder that is the global open source community, however, lack of a laser hasn't stopped them! If you follow our team on Google Plus you'll know that we sometimes go as far as having three or four people in different time zones, collaborating on code, while having someone else in the team test it out on real hardware.  It has not been easy, but we won't let that stop us!    
 
@@ -18,7 +18,7 @@ Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarec
 
 Shop:  [http://endurancerobots.com/order/order-now-2/](http://endurancerobots.com/order/order-now-2/)
 
--- George, kindly sent me a 2.1w L-Cheapo diode laser module.  Waiting on the mailman, I will post pictures once it arrives!
+-- George has kindly sent me a 2.1w L-Cheapo diode laser module.  Waiting on the mailman, I will post pictures once it arrives!
 
 ![http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png](http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png)
 
