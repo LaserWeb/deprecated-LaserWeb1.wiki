@@ -1,14 +1,14 @@
 ## This page is a shout out to anyone who's sponsored the project financially or materially.
 
-**_Want to get involved?_** Simple - we have a couple of [Contributors](https://github.com/openhardwarecoza/LaserWeb/graphs/contributors) on the project, who have devoted time and effort to making LaserWeb better than it was before they joined. Many of these contributors do it for nothing but the passion of working on an open source project, and some doesn't even own a laser. 
+**_Want to get involved?_** Simple - we have a couple of [Contributors](https://github.com/openhardwarecoza/LaserWeb/graphs/contributors) on the project, who have devoted time and effort to making LaserWeb better than it was before they joined. Many of these contributors do it for nothing but the passion of working on an open source project, and some don't even own a laser. 
 
-Through the wonder that is the global open source community, however, that hasn't stopped them! If you follow our team on Google Plus you'll know that we sometimes go as far as having three or four people in different timezones, collaborating on code, while having someone else in the team test it out on real hardware.  It not been easy, but we didn't let that stop us!    
+Through the wonder that is the global open source community, however, lack of a laser hasn't stopped them! If you follow our team on Google Plus you'll know that we sometimes go as far as having three or four people in different time zones, collaborating on code, while having someone else in the team test it out on real hardware.  It has not been easy, but we won't let that stop us!    
 
 ### So how can I help?   
 
 *Easy! Pick a contributor, and show them you care! *
 
-If you sell laser machines / parts / electronics / anything remotely related - I am happy to say we'll gladly take your bribe in exchange for sticking your logo on this page and linking to your stores! We'll probably even hook up the hardware you donate and figure out how it works and add that info/specifics/settings to this here Wiki! If you have any business common sense, you'd see thats a pretty good ROI out of your marketing budget (;
+If you sell laser machines / parts / electronics / anything remotely related - I am happy to say we'll gladly take your bribe in exchange for sticking your logo on this page and linking to your stores! We'll probably even hook up the hardware you donate and figure out how it works and add that info/specifics/settings to this Wiki! If you have any business common sense, you can see that it is a pretty good ROI out of your marketing budget (;
 
 Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarecoza)) - please also send donations / hardware to our [Contributors](https://github.com/openhardwarecoza/LaserWeb/graphs/contributors) !
 
@@ -18,7 +18,7 @@ Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarec
 
 Shop:  [http://endurancerobots.com/order/order-now-2/](http://endurancerobots.com/order/order-now-2/)
 
--- George, kindly sent me a 2.1w L-Cheapo diode laser module.  Waiting on the mailman, will post pics once it arrives!
+-- George, kindly sent me a 2.1w L-Cheapo diode laser module.  Waiting on the mailman, I will post pictures once it arrives!
 
 ![http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png](http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png)
 
@@ -26,7 +26,7 @@ Shop:  [http://endurancerobots.com/order/order-now-2/](http://endurancerobots.co
 
 Shop: [http://openbuildspartstore.com/](http://openbuildspartstore.com/)
 
--- Mark, is always supporting the work I do!
+-- Mark, as always is supporting the work I do!
 
 ![http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png](http://cdn1.bigcommerce.com/server2300/itwgldve/product_images/OpenbuildsSTORE_logo_Header_Small1.png)
 
@@ -38,4 +38,4 @@ If you have contributed anything to this project, even a single wiki entry or fi
 
 *[@openhardwarecoza](https://github.com/openhardwarecoza):  If you would like to help with paying the prototyping costs, you can shoot me a donation on Paypal if you wish: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU
 
-*[@funinthefalls](https://github.com/funinthefalls): If you like my work on the LaserWeb Wiki or bug hunting I have done, I would gladly accept any donation to help prototype my Laser Safety System: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HMLY2MKN9XV98 (Thank you Peter for letting me post this donation link!)
+*[@funinthefalls](https://github.com/funinthefalls): If you like my work on the LaserWeb Wiki or the bug hunting I have been doing, I would gladly accept any donation (monetary or hardware) to help prototype my Laser Safety System: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HMLY2MKN9XV98 (Thank you Peter for letting me post this donation link!)
