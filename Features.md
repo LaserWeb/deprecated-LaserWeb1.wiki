@@ -12,6 +12,8 @@
 3. Grbl
 4. LasaurGrb
 
+If you are a developer and have firmware you would like to see include, we would be happy to add support for you firmware.
+
 ***
 
 
