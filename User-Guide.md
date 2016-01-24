@@ -109,7 +109,15 @@ If the Tabbed Box generator is chosen the following window will appear:
 
 ![Job Window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/job%20modal.png)
 
+###Material Thickness
+
+Use this to enter the thickness of the material you will be working with. This information will be used elswhere to calculate the number of cut passes generated in the Gcode.
+
+***
+
 ###Status
+
+Status information is displayed here after loading a file or using an app.
 
 ***
 
