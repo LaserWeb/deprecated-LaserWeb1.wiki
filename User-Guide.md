@@ -36,6 +36,8 @@ There are two ways to load a Gcode file.
 
 ![Gcode window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/job%20modal.png)
 
+***
+
 ####DXF
 
 1. Click the DXF button and choose the DXF file to load. (please note that only polylines are OK, 
@@ -43,6 +45,8 @@ There are two ways to load a Gcode file.
 2. After selecting the file the following window will appear:
 
 ![DXF window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/dxf.png)
+
+***
 
 ####SVG
 
@@ -66,11 +70,6 @@ After generating the Gcode, you should see it rendered in the center of the scre
 
 ![Raster Render Window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/raster%20gcode%20viewer.png)
 
-
-
-
-
-
 ***
 
 ####Calibrate
@@ -89,7 +88,7 @@ The Jscad drop down currently has two apps available, a parametric gear generato
 
 #####Gear Generator
 
-
+This app will allow you to create parametric gears.
  
 ***
 
@@ -189,10 +188,11 @@ Clicking the Help button takes you to this Wiki.
 
 ###Check For Updates
 
+Clicking on this button allow you to check for updated versions of LaserWeb, the github commit log, and the github changelog.
+
 ***
 
 ##Machine Window
-
 
 
 ###Machine Control Widget
