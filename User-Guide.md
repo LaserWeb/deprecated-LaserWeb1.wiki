@@ -188,7 +188,9 @@ Clicking the Help button takes you to this Wiki.
 
 ###Check For Updates
 
-Clicking on this button allow you to check for updated versions of LaserWeb, the github commit log, and the github changelog.
+Clicking on this button allow you to check for updated versions of LaserWeb, the github commit log, and the github changelog. 
+
+About takes you to the github repository.
 
 ***
 
