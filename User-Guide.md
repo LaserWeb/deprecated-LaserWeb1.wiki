@@ -111,7 +111,7 @@ If the Tabbed Box generator is chosen the following window will appear:
 
 ###Material Thickness
 
-Use this to enter the thickness of the material you will be working with. This information will be used elswhere to calculate the number of cut passes generated in the Gcode.
+Use this to enter the thickness of the material you will be working with. This information will be used when loading a DXF to calculate the number of cut passes generated in the Gcode.
 
 ***
 
@@ -174,9 +174,26 @@ Clicking this button mirrors the object horizontally.
 
 ***
 
-##Machine Window
+##Basic Settings
+###Select Serial Port
+
+Use this to connect to the laser cutter you want to be actively controlling. LaseWeb acan control multiple machines connected to different serial ports at the same time.
 
 ***
+
+###Help 
+
+Clicking the Help button takes you to this Wiki.
+
+***
+
+###Check For Updates
+
+***
+
+##Machine Window
+
+
 
 ###Machine Control Widget
 
