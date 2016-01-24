@@ -1,5 +1,7 @@
 ## Windows
 
+Procedure courtesy of @fuininthefalls (Anthony Bolgar)
+
 On Windows 7 and above, please use the following instructions. We are assuming from a vanilla Windows installation so your mileage may vary depending on things you already have installed. If you find conflicts, please let us know via a GitHub Issue
 
 Prerequisites:
@@ -69,7 +71,7 @@ For a clean testing environment use [Vagrant](http://www.vagrantup.com). For det
 
 ## Ubuntu
 
-Procedure courtery of @quillford : https://github.com/openhardwarecoza/LaserWeb/pull/10
+Procedure courtesy of @quillford : https://github.com/openhardwarecoza/LaserWeb/pull/10
 
 1. Open a terminal
 2. Enter the following command
