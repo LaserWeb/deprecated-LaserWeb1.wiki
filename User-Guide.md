@@ -106,36 +106,62 @@ If the Tabbed Box generator is chosen the following window will appear:
 ***
 
 ##Job Window
+
+![Job Window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/job%20modal.png)
+
 ###Status
 
 ***
 
 ###Code Window
 
+The code window will display the generated Gcode after loading file type or using one of the apps.
+It also lets you paste Gcode directly into LaserWeb from the clipboard.
+
 ***
 
 ###Save Gcode
 
+Clicking this button allows you to save the Generated Gcode.
+
 ***
 
 ##Transformations
+![Transformations Toolbar](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/Scale%20Widget.png)
+
 ###Resize
+
+Entered as a percentage and can be either positive (larger) or negative (smaller).
 
 ***
 
 ###Move
 
+Enter the desired move distance in the translate area in mm and click the move button. Values can be positive or negative.
+
+***
+
+###Reset 3D View
+
+Clicking this button refreshes the objects in the 3D viewer.
+
 ***
 
 ###Rotate
 
+Enter the amount of rotation in degrees. A positive value rotates the object clockwise, negative value rotates the object counter-clockwise.
+
 ***
 
-###Fix Co-ordinates
+###Fix 0,0
+
+Clicking this button moves the object to be completely within the defined workspace.
 
 ***
 
 ###Mirror
+
+Clicking this button mirrors the object horizontally.
 
 
 ***
@@ -152,5 +178,9 @@ Clicking on the Machine Control button opens the machine control widget that all
 ***
 
 ##Console Window
+
+The console window reports back information about what is happening in the software as well as allowing you to send Gcode directly to the laser.
+
+![Console Window](https://github.com/openhardwarecoza/LaserWeb/blob/master/screenshots/Screenshot%20from%202016-01-22%2015-24-02.png) 
 
 ***
