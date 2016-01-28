@@ -1,6 +1,6 @@
 # GCODE POST Interface
 
-Did you know?  You can post Gcode from any app to https://ip-of-laserweb/api/upload?
+Did you know?  You can post Gcode from any app to http://ip-of-laserweb/api/upload?
 
 See https://github.com/openhardwarecoza/LaserWeb/blob/master/server.js#L106 and https://github.com/openhardwarecoza/LaserWeb/blob/master/i/main.js#L300
 
