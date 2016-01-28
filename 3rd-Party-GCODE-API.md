@@ -6,6 +6,8 @@ See https://github.com/openhardwarecoza/LaserWeb/blob/master/server.js#L106 and 
 
 ## AJAX Example:
 
+You can use this example in your own applications. Preferably make the LaserWeb IP configurable, many of our users run it on a Pi or something not-local
+
 ```
 var myGCodeSstoredinaVariableHere = "G1 F10000 Z-3 \n G1 F6500 X10 Y10 \n G1 F6500 X10 Y52.965154503616 \n G1 F6500 X18.2182774490467"
 
