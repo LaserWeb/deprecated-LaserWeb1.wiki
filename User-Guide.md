@@ -175,7 +175,7 @@ Clicking this button mirrors the object horizontally.
 
 ###Draw Bounding Box
 
-Clicking this button will generate a square movement around the objects on the workspace. Very useful for placing / aligning your materials
+Clicking this button will generate a square movement around the objects on the workspace. Very useful for placing / aligning your materials. Laser will be off.
 
 *** 
 
