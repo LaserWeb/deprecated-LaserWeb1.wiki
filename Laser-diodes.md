@@ -1,6 +1,6 @@
 If you want to use a laser diode with Laserweb bellow you will find some settings and recommendations.
 
-JTech Photonics Laser Driver
+### JTech Photonics Laser Driver
 
 Their current driver has a control signal maximum frequency of 5KHz. If you are using Smoothieware to control the driver then a change in the config is needed to have the complete power range of the laser.
 
