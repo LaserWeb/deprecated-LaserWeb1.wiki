@@ -26,6 +26,6 @@ By default its setup to 20 microseconds so that would mean 50KHz and we need 5KH
 
 Bellow you’ll find some tests done with the calibration widget in Laserweb
  
-![](https://plus.google.com/+ArielYahni/posts/XfkSHwDXzeG)
+![calibration smoothie](https://cloud.githubusercontent.com/assets/16444438/12815832/e61e3fe8-cb16-11e5-8ef6-2c57f1f76259.jpg)
 
 If you have a different requirement the following [tool](https://www.unitjuggler.com/convert-frequency-from-kHz-to-%C2%B5s(p).html?val=5) will help you make the convertion 
