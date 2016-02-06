@@ -33,7 +33,7 @@ If you have a different requirement the following [tool](https://www.unitjuggler
 ### JTech Photonics Laser Mount for 52mm shapeoko "silent" spindle
 
 3D printable Openscad mounting solution for a [52mm spindle](http://www.aliexpress.com/af/52mm-spindle.html?ltype=wholesale&d=y&origin=n&isViewCP=y&catId=0&initiative_id=SB_20160205213144&SearchText=52mm+spindle) which also includes an optional Shopvac mount and optional [RPM meter](http://www.ebay.com/itm/Blue-4-Digital-LED-Tachometer-RPM-Speed-Meter-Hall-Proximity-Switch-Sensor-NPN-/141110304579?hash=item20dad45f43:g:wUoAAOxyLN9SfK5R) mount.
-![](https://dl.dropboxusercontent.com/u/56711503/shapeoko_mount.png)
+![](https://dl.dropboxusercontent.com/u/56711503/shapeoko_mount_resize.png)  ![](https://dl.dropboxusercontent.com/u/56711503/shapeoko_mount2_resize.png)
 ```
 $fn=120;
 
@@ -140,7 +140,8 @@ rotate([0, 0, -45]) {
 ```
 
 Optional (but recommended) fan mount to cool the laser heatsink with a 30mm fan.
-![](https://dl.dropboxusercontent.com/u/56711503/shapeoko_mount_fan.png)
+
+![](https://dl.dropboxusercontent.com/u/56711503/shapeoko_mount_fan_resize.png)
 ```
 module 30fan() {
   difference()
