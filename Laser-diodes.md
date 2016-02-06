@@ -37,22 +37,27 @@ If you have a different requirement the following [tool](https://www.unitjuggler
 ```
 $fn=120;
 
+with_vacuum = true;
+with_rpm_meter = true;
 spindle = 53;
 vacuum = 37.2;
 
-//%color("orange") rotate([0, 0, 90]) import("adapter_1_v1_0.stl");
+if (with_vacuum == true) {
+    //%color("orange") rotate([0, 0, 90]) import("adapter_1_v1_0.stl");
+}
 
 translate([0, 0, 10]) color("red") {
     %cylinder(r=spindle/2, h=90);
     %translate([0, 0, -spindle]) cylinder(r=19/2, h=52);
     %translate([0, 0, -72]) cylinder(r=3/2, h=20);
-    rotate([0, 0, -45]) {
-        %translate([-10.5, 0, -14.5]) rotate([0, 90]) cylinder(r=1, h=1);
-        %translate([-44, 0, -14.5]) rotate([0, 90]) cylinder(r=6, h=32);
-        
+    if (with_rpm_meter == true) {
+        rotate([0, 0, -45]) {
+            %translate([-10.5, 0, -14.5]) rotate([0, 90]) cylinder(r=1, h=1);
+            %translate([-44, 0, -14.5]) rotate([0, 90]) cylinder(r=6, h=32);
+            
+        }
     }
 }
-
 
 rotate([0, 0, -45]) {
     difference() {
@@ -64,10 +69,13 @@ rotate([0, 0, -45]) {
                     rotate([0, 0, -90]) { // laser mount
                         translate([-(spindle+2.4)/2, 0, -4.5]) cube([2.4, 32, 30], center=true);
                     }
-                    
-                    translate([-(spindle+2.4)/2, 0, -4.5]) rotate([0, 90]) cylinder(r=11, h=2.4, center=true); // hall effect mount
-                    cylinder(r=(spindle+4.8)/2, h=15); // spindle mount
-                    rotate([0, 0, 45]) translate([0, -65, 0]) cylinder(r=(vacuum/2)+2.4, h=15); //vacuum mount
+                    if (with_rpm_meter == true) {
+                        translate([-(spindle+2.4)/2, 0, -4.5]) rotate([0, 90]) cylinder(r=11, h=2.4, center=true); // hall effect mount
+                    }
+                        cylinder(r=(spindle+4.8)/2, h=15); // spindle mount
+                    if (with_vacuum == true) {
+                        rotate([0, 0, 45]) translate([0, -65, 0]) cylinder(r=(vacuum/2)+2.4, h=15); //vacuum mount
+                    }
                 }
 
                 cylinder(r=(spindle)/2, h=50, center=true); // spindle hole
@@ -101,7 +109,9 @@ rotate([0, 0, -45]) {
                 
             }
             
-            translate([-(spindle-2.4)/2, 0, -4.5]) rotate([0, 90]) cylinder(r=11, h=2.4, center=true); //hall mount backing
+            if (with_rpm_meter == true) {
+                translate([-(spindle-2.4)/2, 0, -4.5]) rotate([0, 90]) cylinder(r=11, h=2.4, center=true); //hall mount backing
+            }
             
             // laser mount backing
             rotate([0, 0, 90]) {
@@ -110,7 +120,9 @@ rotate([0, 0, -45]) {
             } // end laser mount backing
         }
         
-        translate([-(spindle+2.4)/2, 0, -4.5]) rotate([0, 90]) cylinder(r=6.5, h=12, center=true); // hall effect mount cutout
+        if (with_rpm_meter == true) {
+            translate([-(spindle+2.4)/2, 0, -4.5]) rotate([0, 90]) cylinder(r=6.5, h=12, center=true); // hall effect mount cutout
+        }
         
         rotate([0, 0, -90]) {
             translate([-(spindle+2.4)/2, 12.5, -4.5]) rotate([0, 90]) cylinder(r=1.6, h=16, center=true); // laser mount cutout
