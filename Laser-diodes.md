@@ -30,7 +30,7 @@ Bellow you’ll find some tests done with the calibration widget in Laserweb
 
 If you have a different requirement the following [tool](https://www.unitjuggler.com/convert-frequency-from-kHz-to-%C2%B5s(p).html?val=5) will help you make the convertion 
 
-### JTech Photonics Laser Mount for 52mm shapeoko "silent" spindle
+### JTech Photonics Laser Mount for 52mm Shapeoko "silent" Spindle
 
 3D printable Openscad mounting solution for a [52mm spindle](http://www.aliexpress.com/af/52mm-spindle.html?ltype=wholesale&d=y&origin=n&isViewCP=y&catId=0&initiative_id=SB_20160205213144&SearchText=52mm+spindle) which also includes an optional Shopvac mount and optional [RPM meter](http://www.ebay.com/itm/Blue-4-Digital-LED-Tachometer-RPM-Speed-Meter-Hall-Proximity-Switch-Sensor-NPN-/141110304579?hash=item20dad45f43:g:wUoAAOxyLN9SfK5R) mount.
 
