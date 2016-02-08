@@ -179,6 +179,13 @@ Clicking this button will generate a square movement around the objects on the w
 
 *** 
 
+### Precision slider movement
+
+
+Clicking on the sliders ends will enable precision increments using the arrow keys on your keyboard
+
+***
+
 ##Basic Settings
 ###Select Serial Port
 
