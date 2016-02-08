@@ -42,4 +42,4 @@ If you have contributed anything to this project, even a single wiki entry or fi
 
 *[@nathanielstenzel](https://github.com/nathanielstenzel): I have helped some with the raster image support, some code cleanup, etc. Pay Pal seems to have red tape for donation buttons, so just call it a [**thank you**](http://paypal.me/NathanielStenzel) if you send me money to thank me for my work. I would gladly accept hardware like a laser diode with driver board. I could mount that on my little CNC router. 
 
-*[@cojarbi](https://github/cojarbi): Just a happy tester having fun and learning from this guys.
+*[@cojarbi](https://github/cojarbi): Just a happy tester having fun and learning from this guys. [Donate so i can keep having fun](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JCG99A7F2L67L)
