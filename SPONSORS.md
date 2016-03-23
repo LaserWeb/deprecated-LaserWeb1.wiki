@@ -14,11 +14,11 @@ Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarec
 
 ## Sponsors:
 
-* Robots Everywhere / Endurance Robots
+* -- Robots Everywhere / Endurance Robots
 
 Shop:  [http://endurancerobots.com/order/order-now-2/](http://endurancerobots.com/order/order-now-2/)
 
--- George has kindly sent me a 2.1w L-Cheapo diode laser module.  Waiting on the mailman, I will post pictures once it arrives!
+George has kindly sent me a 2.1w L-Cheapo diode laser module.  Waiting on the mailman, I will post pictures once it arrives!-- [NOTE: never got past US customs.  So while their intentions was good,  that means i still dont have a laser to do my own testing on!  Please help! 
 
 ![http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png](http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png)
 
