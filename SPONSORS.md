@@ -37,7 +37,8 @@ If you have contributed anything to this project, even a single wiki entry or fi
 -[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://github.com/openhardwarecoza/LaserWeb/wiki/SPONSORS#paypal-links)
 
 
-*[@openhardwarecoza](https://github.com/openhardwarecoza):  If you would like to help with paying the prototyping costs, you can shoot me a donation on Paypal if you wish: [https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU) or support me on Patreon: [https://www.patreon.com/openhardwarecoza](https://www.patreon.com/openhardwarecoza) - also, I post all personal donations on https://plus.google.com/collection/UtfYZB
+*[@openhardwarecoza](https://github.com/openhardwarecoza):  If you would like to help with paying the prototyping costs, you can shoot me a donation on Paypal if you wish: [https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=45DXEXK9LJSWU) or support me on Patreon: [https://www.patreon.com/openhardwarecoza](https://www.patreon.com/openhardwarecoza) - also, I post all personal donations on https://plus.google.com/collection/UtfYZB  Alternatively you can support me by buying anything from these stores using my affiliate link:   https://www.banggood.com/?p=HO1614632392201406RX
+
 
 *[@funinthefalls](https://github.com/funinthefalls): If you like my work on the LaserWeb Wiki or the bug hunting I have been doing, I would gladly accept any donation (monetary or hardware) to help prototype my Laser Safety System: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HMLY2MKN9XV98 (Thank you Peter for letting me post this donation link!)
 
