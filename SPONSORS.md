@@ -20,6 +20,8 @@ Shop: [http://robots-everywhere.com/re_site/purchase/l-cheapo/](http://robots-ev
 
 -- MK B donated one of their 3.5w MK3 diodes! Arrived today, can't wait to hook it up (7 April 2016)
 
+![https://lh3.googleusercontent.com/-ZQ8L6QLhd00/VwZa9BJ25lI/AAAAAAAAPxM/t9fssBndBy4ww8mAxlkdsjx3TbQ1AMJBQ/w1580-h889-no/2016%2B-%2B1](https://lh3.googleusercontent.com/-ZQ8L6QLhd00/VwZa9BJ25lI/AAAAAAAAPxM/t9fssBndBy4ww8mAxlkdsjx3TbQ1AMJBQ/w1580-h889-no/2016%2B-%2B1)
+
 * OpenBuildsPartStore.com
 
 Shop: [http://openbuildspartstore.com/](http://openbuildspartstore.com/)
