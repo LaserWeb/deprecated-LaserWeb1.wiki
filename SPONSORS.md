@@ -14,14 +14,11 @@ Don't always send it to me ([@openhardwarecoza](https://github.com/openhardwarec
 
 ## Sponsors:
 
-~~* Robots Everywhere / Endurance Robots~~
+* Robots-everywhere.com
 
-~~Shop:  [http://endurancerobots.com/order/order-now-2/](http://endurancerobots.com/order/order-now-2/)~~
+Shop: [http://robots-everywhere.com/re_site/purchase/l-cheapo/](http://robots-everywhere.com/re_site/purchase/l-cheapo/)
 
-~~George has kindly sent me a 2.1w L-Cheapo diode laser module.  Waiting on the mailman, I will post pictures once it arrives!~~
- [NOTE: never got past US customs.  So while their intentions was good,  that means i still don't have a laser to do my own testing on!  Please help! Also, before buying from them, note that US customs seem to be blocking high power laser diodes.
-
-~~![http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png](http://endurancerobots.com/wp-content/themes/twentytwelve/images/logo.png)~~
+-- MK B donated one of their 3.5w MK3 diodes! Arrived today, can't wait to hook it up (7 April 2016)
 
 * OpenBuildsPartStore.com
 
